@@ -9,7 +9,7 @@ Serves: the system can be understood without reading every line.
 - The file system should show the high-level structure and how the parts connect, without reading every line. Like lifting the hood of a car and seeing the main parts.
 - Surface the tangible parts and the high-level glue at the top. Push implementation details down into subdirectories to cut clutter.
 - When there is more than one of a tangible thing (for example, layouts), give each its own file under a unifying subdirectory (for example, `layout/`).
-- Use `README.md` as a brief map of the directory and its files. Add nested `README.md`s for complex subtrees. A reader surveys the system, then descends only where needed.
+- Use `README.md` as a brief map of the directory and its files. Add nested `README.md`s for complex subtrees. A reader surveys the system, then descends only where needed. When adding, moving, or removing files or directories, consider updating the nearest `README.md` map to match.
 - Test 1: does briefly describing the top directories and modules tell a human how the system works?
 - Test 2: can a human point at `foo/bar` in the tree and talk about it meaningfully with an agent, without opening the code?
 - Docstrings map classes to the terms in CONCEPTS.md, so a reader can go from the code to the ontology.
