@@ -33,6 +33,7 @@ Serves: almost every line can be tested quickly, with no I/O.
 - Prefer state-based testing to DI mocks or stubs. Asserting on a mock or a stub asserts internal behaviour.
 - Only when there is no result to check, because the outcome is a side effect, have the production wrapper emit events and track them (output tracking) for both real and nulled instances, and assert on the tracked output.
 - Monkey-patching and module mocking are strictly forbidden. They are doubly wrong: they test interactions, not outcomes, and they reach into the code by hand.
+- Use sociable unit tests at the top level for happy, sad, and key edge cases, and push exhaustive coverage to the lowest-level operations that own the behavior. Avoid heavily testing intermediate code: it locks in design choices and duplicates top-level tests. Stop and ask before adding intermediate tests.
 
 ## Highly testable systems (NULLABLE)
 
